@@ -1,7 +1,7 @@
 {
-  "version": "1.16.4",
-  "installer": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.4/FlowerShop-Setup-1.16.4.exe",
-  "sha256": "cbf1ff139c493761a963f3e04a1e8098f730692f1224d90129ee76baa17f220b",
-  "url": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.4/FlowerShop-1.16.4.zip",
-  "notes": "Исправлены ввод и вставка текста в карточке товара: Ctrl+V, Ctrl+C, Ctrl+X и Ctrl+A теперь работают при русской раскладке клавиатуры во всех полях, включая сводку, описание, состав и SEO."
+  "version": "1.16.5",
+  "installer": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.5/FlowerShop-Setup-1.16.5.exe",
+  "sha256": "9acc2c8c1d5ff95a8d9c80b5917b78466bb0fa86291e02b6379dbfca7f25f048",
+  "url": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.5/FlowerShop-1.16.5.zip",
+  "notes": "Исправлено автообновление: программа больше не устанавливает новую версию в отдельную папку и не возвращается к старой копии после перезапуска."
 }
