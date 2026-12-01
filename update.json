@@ -1,7 +1,7 @@
 {
-  "version": "1.16.7",
-  "installer": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.7/FlowerShop-Setup-1.16.7.exe",
-  "sha256": "9763959486a55e61f7466c43b403e890decc385d130f22be2e60f3b30669c86a",
-  "url": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.7/FlowerShop-1.16.7.zip",
-  "notes": "Обновление теперь скачивается и проверяется заранее и требует одного подтверждения. Добавлены обязательная проверка SHA-256, сохранение каталога и фото при удалении, сведения о версии Windows, конфиденциальности и лицензиях компонентов."
+  "version": "1.16.8",
+  "installer": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.8/FlowerShop-Setup-1.16.8.exe",
+  "sha256": "00f6af145e1543dd5ee61584df0f91d4cd34f752a149ee7d69925349be9531de",
+  "url": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.8/FlowerShop-1.16.8.zip",
+  "notes": "Во встроенную справку добавлена памятка «Безопасная установка и обновление»: официальный источник, проверка SHA-256, действия при предупреждении SmartScreen и остановка установки при ошибке. Обновлён раздел о штатном порядке обновления программы."
 }
