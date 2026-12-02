@@ -1,7 +1,7 @@
 {
-  "version": "1.16.8",
-  "installer": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.8/FlowerShop-Setup-1.16.8.exe",
-  "sha256": "00f6af145e1543dd5ee61584df0f91d4cd34f752a149ee7d69925349be9531de",
-  "url": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.16.8/FlowerShop-1.16.8.zip",
-  "notes": "Во встроенную справку добавлена памятка «Безопасная установка и обновление»: официальный источник, проверка SHA-256, действия при предупреждении SmartScreen и остановка установки при ошибке. Обновлён раздел о штатном порядке обновления программы."
+  "version": "1.17.3",
+  "installer": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.17.3/FlowerShop-Setup-1.17.3.exe",
+  "sha256": "be3986d00f02143f2ff7c3196fb3489c21fa7e52af505ee2f3e1fa3fb8600c98",
+  "url": "https://github.com/nikolbuket-dotcom/flowershop-updates/releases/download/v1.17.3/FlowerShop-1.17.3.zip",
+  "notes": "Объединены официальная «Витрина» и обмен с «Яндекс Цветами»: выгрузка Excel/CSV и фотографий, загрузка цен и остатков с предпросмотром, журнал операций и безопасная очистка пакетов. Восстановлен единый штатный канал обновлений. Данные магазина, фотографии и настройки сохраняются."
 }
